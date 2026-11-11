@@ -45,8 +45,9 @@ button {
   outline-offset: 2px;
 }
 
+/* The highlighter: selecting text marks it like a yellow pen on paper. */
 ::selection {
-  background: var(--color-accent-soft);
+  background: color-mix(in srgb, var(--color-highlight) 35%, transparent);
 }
 
 .visually-hidden {

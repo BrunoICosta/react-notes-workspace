@@ -110,9 +110,9 @@ export const SEED_PAGES_PT_BR: PageSpec[] = [
       ['todo', 'Arrastar um bloco pela alça ⋮⋮ à esquerda para reordenar'],
       ['todo', 'Criar uma subpágina com o + ao lado de uma página na barra lateral'],
       ['heading2', 'Páginas de exemplo'],
-      ['bulleted', '⌨️ Atalhos de teclado: tudo o que dá para fazer pelo teclado.'],
-      ['bulleted', '🧱 Tipos de bloco: um exemplo de cada bloco disponível.'],
-      ['bulleted', '🗂️ Organizando páginas: subpáginas, favoritos, ícones e exclusão.'],
+      ['bulleted', 'Atalhos de teclado: tudo o que dá para fazer pelo teclado.'],
+      ['bulleted', 'Tipos de bloco: um exemplo de cada bloco disponível.'],
+      ['bulleted', 'Organizando páginas: subpáginas, favoritos, ícones e exclusão.'],
       ['divider'],
       [
         'quote',

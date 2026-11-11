@@ -8,7 +8,7 @@ export const workspace = {
     newPage: 'Nova página',
     favorites: 'Favoritos',
     pages: 'Páginas',
-    empty: 'Nenhuma página por aqui ainda.',
+    empty: 'Nenhuma página por aqui ainda',
   },
   tree: {
     expand: 'Expandir {{title}}',

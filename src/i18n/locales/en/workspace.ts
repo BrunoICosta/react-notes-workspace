@@ -10,7 +10,7 @@ export const workspace: Translation<typeof source> = {
     newPage: 'New page',
     favorites: 'Favorites',
     pages: 'Pages',
-    empty: 'No pages here yet.',
+    empty: 'No pages here yet',
   },
   tree: {
     expand: 'Expand {{title}}',

@@ -11,7 +11,7 @@ export function EmptyWorkspace() {
   return (
     <section className={styles.empty} aria-labelledby="empty-workspace-title">
       <div className={styles.illustration} aria-hidden="true">
-        🗒️
+        <Icon name="file" size={24} />
       </div>
       <h1 id="empty-workspace-title" className={styles.title}>
         {hasPages ? t('empty.selectTitle') : t('empty.noPagesTitle')}

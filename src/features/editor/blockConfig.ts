@@ -15,5 +15,5 @@ export const BLOCK_GLYPHS: Record<BlockType, string> = {
   quote: '❝',
   code: '</>',
   divider: '─',
-  callout: '💡',
+  callout: 'i',
 };

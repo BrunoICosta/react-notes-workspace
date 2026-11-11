@@ -110,9 +110,9 @@ export const SEED_PAGES_EN: PageSpec[] = [
       ['todo', 'Drag a block by the ⋮⋮ handle on the left to reorder it'],
       ['todo', 'Create a subpage with the + next to a page in the sidebar'],
       ['heading2', 'Example pages'],
-      ['bulleted', '⌨️ Keyboard shortcuts: everything you can do from the keyboard.'],
-      ['bulleted', '🧱 Block types: one example of every available block.'],
-      ['bulleted', '🗂️ Organizing pages: subpages, favorites, icons and deletion.'],
+      ['bulleted', 'Keyboard shortcuts: everything you can do from the keyboard.'],
+      ['bulleted', 'Block types: one example of every available block.'],
+      ['bulleted', 'Organizing pages: subpages, favorites, icons and deletion.'],
       ['divider'],
       [
         'quote',
